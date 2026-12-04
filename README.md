@@ -90,7 +90,7 @@ Plus the `Comment Sicko` agent (`agents/comment-sicko.md`), spawned by no-commen
 | `plan-with-team` | Blueprint-grade plans: test-first tasks, adversarial review, a tracker ticket per task |
 | `crew` | Session mode: orchestrate on the top tier, cast scout/research/build/refute/debug to tiered subagents (`agents/crew-*.md`) |
 | `recon` | Before a major feature: survey how others build it against primary sources, recommend the fit, stop for a pick |
-| `pr-proof` | Screenshots and recordings of the change running, uploaded to GitHub and added to the PR description |
+| `pr-proof` | Link screenshots and recordings from a dedicated media branch in the PR description |
 
 ## Prerequisites
 
